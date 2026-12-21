@@ -30,7 +30,7 @@ Les visiteurs consultent le catalogue et les avis. Les utilisateurs connectés g
 ## Lancement
 
 ```bash
-git clone https://github.com/SalsabilKortas/kortas-salsabil-cinelist.git
+git clone https://github.com/Developpement-Web-IGL3/kortas-salsabil-cinelist.git
 cd kortas-salsabil-cinelist
 docker compose up --build
 ```
